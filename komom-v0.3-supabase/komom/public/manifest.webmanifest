@@ -1,0 +1,14 @@
+{
+  "name": "KOMOM - 한국에 사는 외국인 엄마를 위한 모든 것",
+  "short_name": "KOMOM",
+  "description": "한국어 학습과 육아 커뮤니티 / Học tiếng Hàn & cộng đồng mẹ nước ngoài",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FDF8F0",
+  "theme_color": "#F2705B",
+  "lang": "ko",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

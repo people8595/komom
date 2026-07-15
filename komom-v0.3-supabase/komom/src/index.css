@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── KOMOM 전역 스타일 ───────────────────────────── */
+html {
+  background: #fdf8f0;
+}
+body {
+  @apply font-sans text-ink antialiased;
+  font-size: 16px;
+  overscroll-behavior-y: none;
+}
+/* 모바일 앱 프레임: 데스크톱에서도 모바일 폭 유지 */
+#root {
+  @apply mx-auto min-h-screen max-w-[480px] bg-cream;
+}
+
+@layer components {
+  .card {
+    @apply rounded-card bg-white p-4 shadow-card;
+  }
+  .btn-primary {
+    @apply flex min-h-[52px] items-center justify-center gap-2 rounded-btn bg-coral px-5 font-semibold text-white transition active:scale-[0.98] disabled:opacity-40;
+  }
+  .btn-secondary {
+    @apply flex min-h-[52px] items-center justify-center gap-2 rounded-btn bg-mint-soft px-5 font-semibold text-mint-deep transition active:scale-[0.98];
+  }
+  .btn-ghost {
+    @apply flex min-h-[44px] items-center justify-center gap-1.5 rounded-btn bg-coral-pale px-4 text-sm font-semibold text-coral-deep transition active:scale-[0.98];
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-semibold;
+  }
+  .input {
+    @apply w-full rounded-btn border-2 border-coral-soft bg-white px-4 py-3 text-base outline-none transition focus:border-coral;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-semibold text-ink-soft;
+  }
+  .page {
+    @apply px-4 pb-28 pt-4;
+  }
+  .section-title {
+    @apply mb-2 mt-6 flex items-center gap-2 text-[17px] font-bold;
+  }
+}
+
+/* 부드러운 진입 애니메이션 */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.rise { animation: rise 0.35s ease both; }
+.rise-1 { animation: rise 0.35s 0.05s ease both; }
+.rise-2 { animation: rise 0.35s 0.12s ease both; }
+.rise-3 { animation: rise 0.35s 0.19s ease both; }
+
+/* 스피커 재생 중 표시 */
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(242,112,91,0.45); }
+  100% { box-shadow: 0 0 0 12px rgba(242,112,91,0); }
+}
+.speaking { animation: pulse-ring 1s infinite; }
